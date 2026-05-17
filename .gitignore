@@ -1,0 +1,13 @@
+workplan.txt
+
+/venv
+/backend/__pycache__
+/backend/documents/Laura_AI_Agent.pptx
+/backend/faiss_index
+/database/init.sql
+
+.env
+
+/backend/experiments_log.jsonl
+/backend/google_credentials.json
+/backend/token.json
